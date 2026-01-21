@@ -27,3 +27,8 @@ git clone https://github.com/TONUSER/teleseerr.git
 cd teleseerr
 cp .env.example .env
 docker compose up -d --build
+```
+
+## License
+
+MIT
