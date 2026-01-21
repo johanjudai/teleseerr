@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  teleserr:
+    build: .
+    container_name: teleserr
+    env_file:
+      - .env
+    restart: unless-stopped
