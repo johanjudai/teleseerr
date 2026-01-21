@@ -1,4 +1,4 @@
-# Teleserr
+# Teleseerr
 
 A lightweight Telegram bot to search and request movies or TV series on Jellyseerr using TMDB.
 
@@ -23,7 +23,7 @@ A lightweight Telegram bot to search and request movies or TV series on Jellysee
 ## Quick start (Docker)
 
 ```bash
-git clone https://github.com/TONUSER/teleserr.git
-cd teleserr
+git clone https://github.com/TONUSER/teleseerr.git
+cd teleseerr
 cp .env.example .env
 docker compose up -d --build
